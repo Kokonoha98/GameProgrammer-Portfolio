@@ -97,7 +97,7 @@ TPS視点でプレイヤーを操作し、
   <img src="Image/flag_09.png" width="30%">
 </p>
 
-[作品の詳細・ソースコードはこちら](source/FlagDash/README.md)
+[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a001_FlagCaptureDash)
 
 ---
 
@@ -131,7 +131,7 @@ TPS視点でプレイヤーを操作し、
   <img src="Image/attribute_03.png" width="30%">
 </p>
 
-[作品の詳細・ソースコードはこちら](source/AttributeStudy/README.md)
+[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a534_AttributeStudiesNewWorld)
 
 ---
 
@@ -166,7 +166,7 @@ TPS視点でプレイヤーを操作し、
   <img src="Image/potion_04.png" width="20%">
 </p>
 
-[作品の詳細・ソースコードはこちら](source/PotionStand/README.md)
+[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a525_dekitate-matikadoportionstand)
 
 ---
 
@@ -192,6 +192,8 @@ TPS視点でプレイヤーを操作し、
 **習得した技術**
 ランダム生成 / カメラ制御 / オブジェクト生成・削除
 
+[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a518_turtledeepadventure/blob/master/README.md)
+
 ---
 
 ### 5. カラーダッシュヒーローズ
@@ -215,6 +217,8 @@ TPS視点でプレイヤーを操作し、
 **習得した技術**
 オブジェクトの順序管理 / 疑似3D演出 / エフェクト制御
 
+[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/Colordashheroes/blob/master/README.md)
+
 ---
 
 ### 6. カクカクビリヤード
@@ -237,6 +241,8 @@ TPS視点でプレイヤーを操作し、
 
 **習得した技術**
 シーン管理 / UI制御 / オブジェクト管理 / レスポンシブ対応
+
+[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a514_kakukakubillard)
 
 ---
 
