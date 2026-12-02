@@ -97,7 +97,7 @@ TPS視点でプレイヤーを操作し、
   <img src="Image/flag_09.png" width="30%">
 </p>
 
-[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a001_FlagCaptureDash)
+[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a001_FlagCaptureDash/blob/master/README.md)
 
 ---
 
@@ -131,7 +131,7 @@ TPS視点でプレイヤーを操作し、
   <img src="Image/attribute_03.png" width="30%">
 </p>
 
-[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a534_AttributeStudiesNewWorld)
+[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a534_AttributeStudiesNewWorld/blob/master/README.md)
 
 ---
 
@@ -166,7 +166,7 @@ TPS視点でプレイヤーを操作し、
   <img src="Image/potion_04.png" width="20%">
 </p>
 
-[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a525_dekitate-matikadoportionstand)
+[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a525_dekitate-matikadoportionstand/blob/master/README.md)
 
 ---
 
@@ -242,7 +242,7 @@ TPS視点でプレイヤーを操作し、
 **習得した技術**
 シーン管理 / UI制御 / オブジェクト管理 / レスポンシブ対応
 
-[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a514_kakukakubillard)
+[作品の詳細・ソースコードはこちら](https://github.com/Kokonoha98/a514_kakukakubillard/blob/master/README.md)
 
 ---
 
